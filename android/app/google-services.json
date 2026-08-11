@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "588679523373",
+    "firebase_url": "https://paybae-4771f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "paybae-4771f",
+    "storage_bucket": "paybae-4771f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588679523373:android:b9a45e0984fbf0720adca4",
+        "android_client_info": {
+          "package_name": "com.example.paybae_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDa9ZiND5fUken4XKvPHmUFdJNjqcwOGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
